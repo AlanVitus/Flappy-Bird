@@ -1,0 +1,62 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vsidx
+*.vscode/
+*.dbmdl
+*.psess
+*.vsp
+*.pdb
+*.cache
+*.log
+
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Bb]uilds/
+*.dll
+*.exe
+*.app
+*.lib
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+*.nuspec
+project.lock.json
+project.fragment.lock.json
+
+# Rider
+.idea/
+*.sln.iml
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Others
+*.swp
+*.bak
+*.tmp
+*.orig
+
+# Unity (if using Unity)
+Library/
+Temp/
+*.unityproj
+*.pidb
+*.sln*
+*.csproj
+*.userprefs
+*.unitypackage
+Build/
+Builds/
+Logs/
+MemoryCaptures/
+obj/
+bin/
